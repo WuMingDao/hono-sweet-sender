@@ -1,0 +1,46 @@
+{
+  "name": "hono-sweet-sender",
+  "version": "0.0.1",
+  "type": "module",
+  "description": "A Hono middleware for convenient content-type based response sending",
+  "keywords": [
+    "hono",
+    "middleware",
+    "content-type",
+    "response"
+  ],
+  "license": "MIT",
+  "author": "",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WuMingDao/hono-sweet-sender.git"
+  },
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      }
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "hono": ">=4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.17",
+    "hono": "^4.12.23",
+    "typescript": "^5.8.3",
+    "vitest": "^4.1.8"
+  }
+}
