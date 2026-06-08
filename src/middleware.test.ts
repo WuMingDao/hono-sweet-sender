@@ -101,7 +101,7 @@ describe('sweetSender middleware', () => {
       let called = false
 
       chainedApp.use(sweetSender)
-      chainedApp.use(async (c, next) => {
+      chainedApp.use(async (_c, next) => {
         called = true
         await next()
       })

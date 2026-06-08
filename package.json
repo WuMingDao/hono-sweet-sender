@@ -3,6 +3,8 @@
   "version": "0.0.1",
   "type": "module",
   "description": "A Hono middleware for convenient content-type based response sending",
+  "homepage": "https://github.com/WuMingDao/hono-sweet-sender",
+  "bugs": "https://github.com/WuMingDao/hono-sweet-sender/issues",
   "keywords": [
     "hono",
     "middleware",
@@ -10,7 +12,7 @@
     "response"
   ],
   "license": "MIT",
-  "author": "",
+  "author": "WuMingDao",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/WuMingDao/hono-sweet-sender.git"
